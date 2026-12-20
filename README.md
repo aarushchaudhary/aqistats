@@ -71,3 +71,8 @@ This project is divided into four sequential phases, executed within `notebooks/
 
 ---
 *Developed as a comprehensive application of Statistical Methods and Machine Learning.*
+
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
